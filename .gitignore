@@ -1,0 +1,29 @@
+# Ignorar archivos de entorno y credenciales
+.env
+checklistmbe-firebase-adminsdk-*.json
+testfb-cf9f4-firebase-adminsdk-*.json
+
+# Ignorar todos los archivos .json excepto datos_extraidos.json
+*.json
+!datos_extraidos.json
+
+# Python archivos compilados y temporales
+__pycache__/
+*.py[cod]
+
+# Carpetas de entorno y distribución
+.Python
+env/
+build/
+dist/
+*.egg-info/
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
